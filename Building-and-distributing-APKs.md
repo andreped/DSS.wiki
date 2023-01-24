@@ -43,3 +43,17 @@ When finished, be sure to click on the `Summary` button on the left hand side, w
 If you are signed into GitHub, you should then be able to see that a new **Artifact** has been generated.
 
 That is the APK! This can then be downloaded on any mobile device for further testing :]
+
+## How to install the APK on your phone
+
+### Enabling development options
+
+As the APK itself has not been signed by a trusted developer (yet), we need to **enable development options** (more details on how to do that [here](https://developer.android.com/studio/debug/dev-options#enable)).
+
+This can simply be achieved by:
+1) Go to `Settings` on your Android phone.
+2) Scroll down to the `About phone` tab and open it.
+3) Click on `Software information`.
+4) Then, click on the `Build number` *five times* which should prompt a dialog whether you wish to enable developer mode (or similar).
+5) Then go back to `Settings`, scroll all the way down, click on `Developer options`, and at the top toggle to enable it (it should say `On` if enabled).
+
