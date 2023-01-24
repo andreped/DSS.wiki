@@ -19,6 +19,9 @@ you will need to install the Flutter and Dart plugins to Android Studio. This ca
 
 2. Select Marketplace, select the Flutter plugin and click Install.
 
+**Note:** Here we assume that you are using **Windows** for development!
+Development on Linux or macOS is perfectly possible, but then expect the steps to differ slightly (especially for macOS!).
+
 ## Setup simple test app + virtual mobile device
 
 To get started using Android Studio, it is beneficial to start with an example.
