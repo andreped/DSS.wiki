@@ -13,6 +13,8 @@ I successfully developed a distributed IPA using macOS-12 with XCode 14.2, so I 
 
 If you experience any issues with building the IPA with GitHub Actions, you can check which tools and versions that are bundled as part of a specific OS-version, for instance for `macos-12`, see [here](https://github.com/actions/runner-images/blob/main/images/macos/macos-12-Readme.md).
 
+[This resource](https://docs.codemagic.io/troubleshooting/common-ios-issues/) was also very helpful in me understanding why I was unable to sign my IPA with the Actions CI.
+
 ## Setup Flutter
 
 To use Flutter for iOS development, you will have to have XCode, git, and CocoaPods installed. Information on how to do that can be found on [the Flutter documentations website](https://docs.flutter.dev/get-started/install/macos).
