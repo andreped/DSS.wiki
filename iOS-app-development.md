@@ -11,10 +11,6 @@ To build for iOS, you will need to use XCode. It is possible to develop using a 
 
 I successfully developed a distributed IPA using macOS-12 with XCode 14.2, so I would recommend the same (see [here](https://developer.apple.com/xcode/resources/) for how to download XCode). I had issues with signing the IPA for older versions of XCode with older OS, i.e., macOS-11 and XCode 13, so I would recommend using the later versions (or preferably the same).
 
-If you experience any issues with building the IPA with GitHub Actions, you can check which tools and versions that are bundled as part of a specific OS-version, for instance for `macos-12`, see [here](https://github.com/actions/runner-images/blob/main/images/macos/macos-12-Readme.md).
-
-[This resource](https://docs.codemagic.io/troubleshooting/common-ios-issues/) was also very helpful in me understanding why I was unable to sign my IPA with the Actions CI.
-
 ## Setup Flutter
 
 To use Flutter for iOS development, you will have to have XCode, git, and CocoaPods installed. Information on how to do that can be found on [the Flutter documentations website](https://docs.flutter.dev/get-started/install/macos).
@@ -40,3 +36,14 @@ To use the app with XCode, you will need to initialize the iOS project using `fl
 To debug on an iPhone, connect the phone with USB to the macbook, then run the app.
 
 You might need to allow debugging on the phone, but it should work out-of-the-box.
+
+## Useful resources
+
+1. If you experience any issues with building the IPA with GitHub Actions, you can check which tools and versions that are bundled as part of a specific OS-version, for instance for `macos-12`, see [here](https://github.com/actions/runner-images/blob/main/images/macos/macos-12-Readme.md).
+
+2. [This resource](https://docs.codemagic.io/troubleshooting/common-ios-issues/) was also very helpful in me understanding why I was unable to sign my IPA with the Actions CI.
+
+3. When building the IPA and to be able to sign it with GitHub Actions CI workflows, [here](https://github.com/flutter/flutter/issues/106612#issuecomment-1179567877) is a good example on how the generated `exportOptions.plist` should look like.
+
+4. If you are getting issues with Provisioning Profiles in the CI, [codemagic](https://docs.flutter.dev/deployment/ios#create-a-build-archive-with-codemagic-cli-tools) made it possible a one-liner. Just be sure to install it using `pip` and calling `xcode-project use-profiles`, which should make the `export_options.plist` for you with automatically filled provision profile (given that you have provided the correct certificate/mobileprovision/passwords to GitHub Secrets).
+
