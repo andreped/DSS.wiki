@@ -11,6 +11,8 @@ To build for iOS, you will need to use XCode. It is possible to develop using a 
 
 I successfully developed a distributed IPA using macOS-12 with XCode 14.2, so I would recommend the same (see [here](https://developer.apple.com/xcode/resources/) for how to download XCode). I had issues with signing the IPA for older versions of XCode with older OS, i.e., macOS-11 and XCode 13, so I would recommend using the later versions (or preferably the same).
 
+If you experience any issues with building the IPA with GitHub Actions, you can check which tools and versions that are bundled as part of a specific OS-version, for instance for `macos-12`, see [here](https://github.com/actions/runner-images/blob/main/images/macos/macos-12-Readme.md).
+
 ## Setup Flutter
 
 To use Flutter for iOS development, you will have to have XCode, git, and CocoaPods installed. Information on how to do that can be found on [the Flutter documentations website](https://docs.flutter.dev/get-started/install/macos).
