@@ -1,6 +1,6 @@
 Installing an IPA built for Ad-Hoc distribution is a lot more annoying to install on an iOS device than on Android.
 
-For Ad-Hoc distriubution, the app can only be installed on selected devices, which are predefined before the IPA is built.
+For Ad-Hoc distribution, the app can only be installed on selected devices, which are predefined before the IPA is built.
 
 On Android the app can be installed by downloading the APK to the phone and running the installer, but on iOS a workaround is required:
 
